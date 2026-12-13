@@ -1,6 +1,6 @@
 # NCS_AgentSociety
 
-Open-source code for the Perspective article **"Generating complex societies via large language model agents"** Accepted by **Nature Computational Science**.
+Open-source code for the Perspective article **"Generating complex societies via large language model agents"** just accepted by **Nature Computational Science**.
 
 This repository contains three simulation modules that use large language model (LLM) agents to simulate different aspects of complex societies. Each module can be run independently; see the README in each subfolder for setup and run instructions.
 
